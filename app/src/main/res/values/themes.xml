@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Application Theme -->
+    <style name="Theme.DukanPOS" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/brand_purple_dark</item>
+        <item name="android:navigationBarColor">@color/brand_purple_dark</item>
+        <item name="android:windowBackground">@color/brand_purple</item>
+    </style>
+
+    <!-- Splash Screen Theme (using androidx.core.splashscreen) -->
+    <style name="Theme.DukanPOS.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/brand_purple</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/brand_purple</item>
+        <item name="postSplashScreenTheme">@style/Theme.DukanPOS</item>
+    </style>
+
+    <!-- Legacy style alias -->
+    <style name="Theme.MyApplication" parent="Theme.DukanPOS" />
+</resources>

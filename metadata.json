@@ -1,0 +1,6 @@
+{
+  "name": "DukanPOS",
+  "description": "Commercial Point of Sale, Khata & Inventory Management App for Shop Owners",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

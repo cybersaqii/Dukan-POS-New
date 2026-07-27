@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Centered Storefront + Register Icon inside 66dp safe zone (21..87) -->
+    <group
+        android:translateX="22"
+        android:translateY="22">
+        <!-- Store Roof Awning -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M 6,18 L 58,18 L 53,4 L 11,4 Z" />
+        <!-- Awning Scallops/Stripes -->
+        <path
+            android:fillColor="#DDD6FE"
+            android:pathData="M 12,4 L 17,18 L 25,18 L 20,4 Z M 29,4 L 34,18 L 42,18 L 37,4 Z M 44,4 L 49,18 L 53,18 L 50,4 Z" />
+        <!-- Store Wall Body -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M 8,20 L 56,20 C 58.2,20 60,21.8 60,24 L 60,56 C 60,58.2 58.2,60 56,60 L 8,60 C 5.8,60 4,58.2 4,56 L 4,24 C 4,21.8 5.8,20 8,20 Z" />
+        <!-- Door Window & Cash Register Accents -->
+        <path
+            android:fillColor="#6D28D9"
+            android:pathData="M 10,26 L 28,26 L 28,42 L 10,42 Z M 34,26 L 54,26 L 54,54 L 34,54 Z M 14,30 L 24,30 L 24,38 L 14,38 Z M 38,30 L 50,30 L 50,38 L 38,38 Z" />
+        <!-- Door Knob & Register Buttons -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M 22,46 A 2,2 0 1,0 22,50 A 2,2 0 1,0 22,46 Z M 40,42 L 48,42 L 48,50 L 40,50 Z" />
+    </group>
+</vector>
